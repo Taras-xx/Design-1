@@ -1,5 +1,5 @@
 %% ===== URUCHOMIENIE MODELU =====
-model = 'MesurementCard_1';
+model = 'MesurementCard_2';
 
 load_system(model)
 simOut = sim(model);

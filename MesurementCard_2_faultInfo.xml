@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<MF0 version="1.1" packageUris="http://schema.mathworks.com/mf0/faultinfo_datamodel/R2021a">
+  <faultinfo.FaultContainerSet type="faultinfo.FaultContainerSet" uuid="1cbff4ed-4e91-4c38-aee2-615548de1652">
+    <conditionals type="faultinfo.conditional.Conditional" uuid="ea5aeea7-0e84-4a80-8b6a-457e5041a233">
+      <checksum>00000000-0000-0000-0000-000000000000</checksum>
+      <condition>x == true</condition>
+      <mustBeLogged>false</mustBeLogged>
+      <name>SampleConditional</name>
+      <resyncRefBlkID></resyncRefBlkID>
+      <resyncUUID>00000000-0000-0000-0000-000000000000</resyncUUID>
+      <symbols type="faultinfo.conditional.ExpressionSymbol" uuid="b4a3c021-f7f7-4512-9244-64d4519af053">
+        <expression>true</expression>
+        <name>x</name>
+      </symbols>
+    </conditionals>
+    <isEnabled>false</isEnabled>
+    <lastUpdatedAt>2026-04-23T10:12:58</lastUpdatedAt>
+    <modelName>MesurementCard_2</modelName>
+    <modelUUID>1e58e739-5d6c-40b5-9500-dacb14363c81</modelUUID>
+  </faultinfo.FaultContainerSet>
+</MF0>
